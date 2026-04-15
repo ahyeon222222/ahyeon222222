@@ -7,7 +7,7 @@ from flask import Flask, render_template, request, send_file, session
 import google.generativeai as genai
 
 # --- 설정 ---
-API_KEY = os.environ.get("GEMINI_API_KEY", "Gemini API Key 22")
+API_KEY = os.environ.get("GEMINI_API_KEY")
 EXCEL_COLUMNS = ["사용일자", "사용업체명", "사용금액", "증빙구분", "사용내역"]
 
 app = Flask(__name__)
